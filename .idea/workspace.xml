@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="13321c44-e8d7-4b27-a167-c41b5cad8bb3" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/E10_DJDLA.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/E16_DJDLA.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/E17_DJDLA.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/E18_DJDLA.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/E19_DJDLA.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/E20_DJDLA.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/E9_DJDLA.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Ejemplo_Uno/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Ejemplo_Uno/.idea/Ejemplo_Uno.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Ejemplo_Uno/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Ejemplo_Uno/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Ejemplo_Uno/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Ejemplo_Uno/Ejemplo_Uno.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../GA1_2_DJDLA/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../GA1_2_DJDLA/.idea/GA1_2_DJDLA.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../GA1_2_DJDLA/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../GA1_2_DJDLA/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../GA1_2_DJDLA/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../GA1_2_DJDLA/E14_DJDLA.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../GA1_2_DJDLA/E15_DJDLA.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../GA1_DJDLA" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../HolaMundo/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../HolaMundo/.idea/HolaMundo.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../HolaMundo/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../HolaMundo/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../HolaMundo/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../HolaMundo/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../HolaMundo/hola_mundo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../HolaMundo2/.vscode/settings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../HolaMundo2/hola_mundo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Modificar_Valores/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Modificar_Valores/.idea/Modificar_Valores.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Modificar_Valores/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Modificar_Valores/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Modificar_Valores/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Modificar_Valores/modificar_valores.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Reglas_Convenciones/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Reglas_Convenciones/.idea/Reglas_Convenciones.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Reglas_Convenciones/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Reglas_Convenciones/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Reglas_Convenciones/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Reglas_Convenciones/reglas_convenciones.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Reglas_Convenciones/tipos_datos.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Sintaxis/modificar_valores" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Sintaxis/sintaxis.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Sintaxis/variables.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../SintaxisP/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../SintaxisP/.idea/SintaxisP.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../SintaxisP/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../SintaxisP/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../SintaxisP/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../SintaxisP/sintaxisp.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Variables/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Variables/.idea/Variables.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Variables/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Variables/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Variables/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Variables/variables.py" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 0
+}]]></component>
+  <component name="ProjectId" id="3CiNeMp5ezlizkgHMhDRDB5x78Z" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.E10_DJDLA.executor": "Run",
+    "Python.E11_DJDLA.executor": "Run",
+    "Python.E12_DJDLA.executor": "Run",
+    "Python.E13_DJDLA.executor": "Run",
+    "Python.E14_DJDLA.executor": "Run",
+    "Python.E15_DJDLA.executor": "Run",
+    "Python.E16_DJDLA.executor": "Run",
+    "Python.E17_DJDLA.executor": "Run",
+    "Python.E18_DJDLA.executor": "Run",
+    "Python.E19_DJDLA.executor": "Run",
+    "Python.E1_DJDLA.executor": "Run",
+    "Python.E20_DJDLA.executor": "Run",
+    "Python.E2_DJDLA.executor": "Run",
+    "Python.E3_DJDLA.executor": "Run",
+    "Python.E4_DJDLA.executor": "Run",
+    "Python.E5_DJDLA.executor": "Run",
+    "Python.E6_DJDLA.executor": "Run",
+    "Python.E7_DJDLA.executor": "Run",
+    "Python.E8_DJDLA.executor": "Run",
+    "Python.E9_DJDLA.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-14705d77f0bb-aa17d162503b-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-243.25659.43" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="13321c44-e8d7-4b27-a167-c41b5cad8bb3" name="Changes" comment="" />
+      <created>1776864524611</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1776864524611</updated>
+    </task>
+    <servers />
+  </component>
+</project>
